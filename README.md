@@ -2,11 +2,10 @@
 ## 📊 Languages & Tools
 
 ### Top Languages
-- **JavaScript** - [View Repositories](https://github.com/cranberrymuffin?tab=repositories&language=javascript) | **21 repos**
-- **Python** - [View Repositories](https://github.com/cranberrymuffin?tab=repositories&language=python) | **4 repos**
-- **TypeScript** - [View Repositories](https://github.com/cranberrymuffin?tab=repositories&language=typescript) | **4 repos**
-- **Swift** - [View Repositories](https://github.com/cranberrymuffin?tab=repositories&language=swift) | **3 repos**
-- **Kotlin** - [View Repositories](https://github.com/cranberrymuffin?tab=repositories&language=kotlin) | **1 repo**
+- **JavaScript** - [View Repositories](https://github.com/cranberrymuffin?tab=repositories&language=javascript) | **19 repos**
+- **TypeScript** - [View Repositories](https://github.com/cranberrymuffin?tab=repositories&language=typescript) | **3 repos**
+- **Swift** - [View Repositories](https://github.com/cranberrymuffin?tab=repositories&language=swift) | **2 repos**
+- **Python** - [View Repositories](https://github.com/cranberrymuffin?tab=repositories&language=python) | **2 repos**
 
 ### Frameworks & Libraries
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
@@ -30,4 +29,4 @@
 
 ---
 
-*Last updated: 2026-11-22*
+*Last updated: 2026-11-29*
